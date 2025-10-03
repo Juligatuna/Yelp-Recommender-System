@@ -1,7 +1,12 @@
 # Yelp Recommender System
 
-A simple **movie-style recommender system for Yelp businesses** built using 
-[Surprise](https://surprise.readthedocs.io/) (SVD) and deployed with **Streamlit + Docker**.
+This project demonstrates a complete end-to-end recommender system workflow:
+
+- **Exploratory Data Analysis (EDA):** Conducted in PySpark on Databricks for handling the large Yelp dataset.  
+- **Model Training:** Collaborative filtering using the SVD algorithm to generate personalized business recommendations.  
+- **Deployment:** The trained model is served through a **Streamlit app**, containerized with **Docker** for portability and easy deployment.  
+
+The project highlights how large-scale data can be analyzed in a distributed environment, transformed into a machine learning model, and deployed as a user-friendly application.
 
 ## Features
 - Personalized top-N recommendations for any user ID
